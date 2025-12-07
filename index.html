@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+    <link rel="icon" type="image/png" href="images/pokeball.png" />
+    <link rel="stylesheet" href="/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+</head>
+<body>
+    <header>
+        <h1>Pokédex</h1>
+    </header>
+    <main>
+
+        <section class="input-cont">
+            <p id="input-para">Search for a Pokemon</p>
+
+            <input type="text" id="input" placeholder="e.g. Pikachu">
+
+            <button id="btn">Search</button>
+        </section>
+
+        <section class="output-cont">
+            <img class="poke-go" src="images/pokemon-go.png" alt="Pokemon Go Logo">
+
+            <div class="loader hide"></div>
+
+            <div class="output hide">
+                <img id="poke-img" src="images/pokeball.png" alt="Pokemon Image">
+                <p id="poke-name">---------</p>
+                <p id="poke-height">---  --</p>
+                <p id="poke-weight">-- --</p>
+                <p id="poke-type">----</p>
+                <p id="poke-abilities">-------------</p>
+            </div>
+        </section>
+
+    </main>
+    <script src="/script.js"></script>
+</body>
+</html>
